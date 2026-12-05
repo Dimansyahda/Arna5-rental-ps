@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arma5 – Rental PlayStation</title>
+<meta name="description" content="Lihat unit PlayStation, reservasi jadwal bermain, kelola sesi, dan pantau pendapatan Arma5.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🎮%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Rajdhani:wght@600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#app">Lewati ke konten</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#/unit">ARMA<b>5</b></a>
+    <button class="burger" id="burger" aria-label="Buka menu" aria-expanded="false" aria-controls="nav">☰</button>
+    <nav id="nav" aria-label="Menu utama"></nav>
+  </div>
+</header>
+
+<main id="app" class="wrap"></main>
+
+<dialog id="dlg"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<footer class="wrap foot">
+  <p>Prototipe berdasarkan SKPL ARMA5-SKPL-01 · Data demo tersimpan di browser (localStorage).</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
